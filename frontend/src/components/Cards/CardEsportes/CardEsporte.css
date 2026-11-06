@@ -1,0 +1,131 @@
+.modalidades {
+  padding: 35px 0 50px;
+  background-color: #eef3f3;
+}
+
+.modalidades .cabecalho-experiencias {
+  margin-top: 0;
+  margin-bottom: 30px;
+}
+
+.esportes {
+  display: flex;
+  gap: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.cartao-esporte {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  height: 440px;
+  overflow: hidden;
+  background-color: #082f34;
+  color: #ffffff;
+  border-radius: 4px;
+}
+
+.foto-esporte {
+  position: relative;
+  flex: 1;
+  overflow: hidden;
+}
+
+.foto-esporte img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.conteudo-esporte {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-end;
+  padding: 20px;
+  background: linear-gradient(to top, #082f34, rgba(8, 47, 52, 0.45) 45%, transparent 65%);
+}
+
+.numero-esporte {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.categoria-esporte {
+  padding: 5px 10px;
+  border: 1px solid #f2994a;
+  border-radius: 4px;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 13px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  background-color: rgba(8, 47, 52, 0.7);
+}
+
+.conteudo-esporte h3 {
+  margin: 8px 0 6px;
+  font-family: 'Anton', Impact, sans-serif;
+  font-size: 32px;
+  font-weight: normal;
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+.conteudo-esporte p {
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.botao-esporte {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  background-color: #082f34;
+  color: #ffffff;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 18px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+.seta-esporte {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 50%;
+  font-family: Arial, sans-serif;
+  font-size: 20px;
+}
+
+.botao-esporte:hover {
+  background-color: #f2994a;
+  color: #082f34;
+}
+
+@media (max-width: 768px) {
+  .esportes {
+    flex-direction: column;
+  }
+
+  .cartao-esporte {
+    height: 380px;
+  }
+}

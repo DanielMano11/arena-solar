@@ -1,0 +1,135 @@
+.experiencias {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 215px 215px;
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 15px 20px 40px;
+}
+
+.cartao-experiencia {
+  display: flex;
+  flex-direction: column;
+  background-color: #072b31;
+  color: #ffffff;
+  overflow: hidden;
+  border-radius: 4px;
+}
+
+.cartao-destaque {
+  grid-row: span 2;
+}
+
+.foto-experiencia {
+  position: relative;
+  flex: 1;
+  overflow: hidden;
+}
+
+.imagem-experiencia {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.conteudo-experiencia {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 18px 24px;
+  background: linear-gradient(to top, #072b31 0%, rgba(7, 43, 49, 0.75) 45%, transparent 85%);
+}
+
+.cartao-destaque .conteudo-experiencia {
+  padding: 24px;
+}
+
+.numero-experiencia {
+  position: absolute;
+  top: 14px;
+  left: 24px;
+  font-size: 13px;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.cartao-destaque .numero-experiencia {
+  display: none;
+}
+
+.conteudo-experiencia h3 {
+  margin-bottom: 6px;
+  font-family: 'Anton', Impact, sans-serif;
+  font-size: 21px;
+  font-weight: normal;
+  line-height: 1.15;
+  text-transform: uppercase;
+}
+
+.cartao-destaque .conteudo-experiencia h3 {
+  font-size: 28px;
+}
+
+.conteudo-experiencia p {
+  font-size: 12.5px;
+  line-height: 1.4;
+  color: #b0c7cb;
+}
+
+.botao-estrutura {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 24px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 11.5px;
+  font-weight: bold;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+
+.botao-estrutura:hover {
+  background-color: #0b363d;
+}
+
+.seta-estrutura {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 50%;
+  font-size: 14px;
+}
+
+.botao-estrutura:hover .seta-estrutura {
+  background-color: #f2994a;
+  border-color: #f2994a;
+  color: #072b31;
+}
+
+@media (max-width: 768px) {
+  .experiencias {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+  }
+
+  .cartao-destaque {
+    grid-row: auto;
+    height: 360px;
+  }
+
+  .cartao-experiencia {
+    height: 230px;
+  }
+}

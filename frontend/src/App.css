@@ -1,0 +1,58 @@
+.aplicacao {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.cabecalho-experiencias {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 30px;
+  max-width: 1200px;
+  margin: 40px auto 15px;
+  padding: 0 20px;
+  color: #061c2b;
+}
+
+.cabecalho-experiencias small {
+  display: block;
+  margin-bottom: 6px;
+  color: #e88936;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.cabecalho-experiencias h2 {
+  font-family: 'Anton', Impact, sans-serif;
+  font-size: 44px;
+  font-weight: normal;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.cabecalho-experiencias h2 span {
+  border-bottom: 3px solid #f2994a;
+}
+
+.cabecalho-experiencias p {
+  max-width: 230px;
+  padding: 5px 0 5px 20px;
+  border-left: 1px solid #dddddd;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+  .cabecalho-experiencias {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .cabecalho-experiencias h2 {
+    font-size: 32px;
+  }
+}

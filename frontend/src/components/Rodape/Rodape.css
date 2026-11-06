@@ -1,0 +1,127 @@
+.rodape {
+  background-color: #ffffff;
+  color: #112d32;
+  padding: 48px 20px 22px;
+  margin-top: auto;
+  border-top: 1px solid #eef2f3;
+}
+
+.rodape .container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.rodape-principal {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 36px;
+}
+
+.rodape-coluna {
+  display: flex;
+  flex-direction: column;
+}
+
+.rodape-logo {
+  height: 38px;
+}
+
+.rodape-descricao {
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: #64748b;
+  max-width: 280px;
+  margin-top: 16px;
+}
+
+.rodape-titulo {
+  font-size: 11.5px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  color: #082f34;
+  margin-bottom: 16px;
+  text-transform: uppercase;
+}
+
+.rodape-links {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.rodape-links a {
+  color: #64748b;
+  text-decoration: none;
+  font-size: 12.5px;
+}
+
+.rodape-links a:hover {
+  color: #e88936;
+}
+
+.rodape-horario {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  margin-bottom: 14px;
+}
+
+.rodape-dias {
+  font-size: 12px;
+  color: #64748b;
+}
+
+.rodape-horas {
+  font-size: 13.5px;
+  font-weight: bold;
+  color: #082f34;
+}
+
+.rodape-info-contato {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.rodape-email,
+.rodape-telefone {
+  color: #64748b;
+  text-decoration: none;
+  font-size: 12px;
+}
+
+.rodape-email:hover,
+.rodape-telefone:hover {
+  color: #e88936;
+}
+
+.rodape-inferior {
+  margin-top: 36px;
+  padding-top: 16px;
+  border-top: 1px solid #eef2f3;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.rodape-copyright,
+.rodape-slogan {
+  font-size: 11.5px;
+  color: #94a3b8;
+}
+
+@media (max-width: 768px) {
+  .rodape-principal {
+    flex-direction: column;
+    gap: 26px;
+  }
+
+  .rodape-inferior {
+    flex-direction: column;
+    text-align: center;
+    gap: 8px;
+  }
+}
