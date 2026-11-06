@@ -26,7 +26,7 @@ export function Sobre() {
         <div className="sobre-destaques">
           <div className="card-destaque-sobre">
             <strong>06</strong>
-            <span>Quadras oficiais</span>
+            <span>Quadras</span>
             <p>Areia tratada e iluminação em LED para jogos diurnos e noturnos.</p>
           </div>
 
@@ -36,7 +36,7 @@ export function Sobre() {
             <p>Quadras preparadas para Beach Tennis, Vôlei de Praia e Futevôlei.</p>
           </div>
           <div className="card-destaque-sobre">
-            <strong>06h–23h</strong>
+            <strong>06h – 23h</strong>
             <span>Todos os dias</span>
             <p>Horários flexíveis de segunda a domingo para treinar ou jogar com amigos.</p>
           </div>
