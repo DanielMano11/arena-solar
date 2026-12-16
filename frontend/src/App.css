@@ -56,3 +56,6 @@
     font-size: 32px;
   }
 }
+
+.aplicacao > main { flex: 1; }
+section[id] { scroll-margin-top: 180px; }

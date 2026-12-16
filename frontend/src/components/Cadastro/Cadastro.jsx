@@ -27,13 +27,13 @@ export function Cadastro() {
   function enviarCadastro(event) {
     event.preventDefault();
 
-    if (nome === '' || email === '' || telefone === '' || modalidade === '') {
+    if (nome.trim() === '' || email.trim() === '' || telefone.trim() === '' || modalidade === '') {
       setMensagemErro('Por favor, preencha todos os campos obrigatórios.');
       setMensagemSucesso('');
       return;
     }
 
-    const partes = nome.trim().split(' ');
+    const partes = nome.trim().split(/\s+/);
     const iniciais = partes.length > 1
       ? (partes[0][0] + partes[partes.length - 1][0]).toUpperCase()
       : nome.substring(0, 2).toUpperCase();

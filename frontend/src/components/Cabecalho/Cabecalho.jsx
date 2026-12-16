@@ -1,24 +1,26 @@
+import { Link } from 'react-router-dom';
 import './Cabecalho.css';
 
 export function Cabecalho() {
   return (
     <header className="cabecalho">
       <div className="container">
-        <a href="#inicio">
+        <Link to="/">
           <img src="/images/logo.png" alt="Arena Solar" className="logo" />
-        </a>
+        </Link>
 
         <nav className="menu">
-          <a href="#inicio">Início</a>
-          <a href="#sobre">Sobre a arena</a>
-          <a href="#modalidades">Modalidades</a>
-          <a href="#estrutura">Estrutura</a>
-          <a href="#cadastro">Cadastro</a>
+          <Link to="/">Início</Link>
+          <Link to="/#sobre">Sobre a arena</Link>
+          <Link to="/#modalidades">Modalidades</Link>
+          <Link to="/#estrutura">Estrutura</Link>
+          <Link to="/cadastro">Cadastro</Link>
+          <Link to="/clima">Clima para jogar</Link>
         </nav>
 
-        <a href="#cadastro" className="botao-atleta">
+        <Link to="/cadastro" className="botao-atleta">
           <span>ÁREA DO ATLETA</span>
-        </a>
+        </Link>
       </div>
     </header>
   );

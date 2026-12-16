@@ -1,0 +1,168 @@
+.pagina-clima {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 50px 20px 40px;
+  flex: 1;
+  color: #061c2b;
+}
+
+.cabecalho-clima small {
+  display: block;
+  margin-bottom: 6px;
+  color: #e88936;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.cabecalho-clima h1,
+.titulo-pagina-nao-encontrada {
+  font-family: 'Anton', Impact, sans-serif;
+  font-size: 44px;
+  font-weight: normal;
+  line-height: 1.2;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+.cabecalho-clima h1 span {
+  border-bottom: 3px solid #f2994a;
+}
+
+.cabecalho-clima p {
+  color: #475569;
+  font-size: 14.5px;
+  line-height: 1.65;
+}
+
+.dados-clima {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 30px 0 24px;
+}
+
+.dados-clima article {
+  padding: 20px;
+  background-color: #082f34;
+  color: #ffffff;
+  border-top: 3px solid #f2994a;
+  border-radius: 4px;
+}
+
+.dados-clima h2 {
+  margin-bottom: 12px;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.dados-clima strong {
+  display: block;
+  font-family: 'Anton', Impact, sans-serif;
+  font-size: 32px;
+  font-weight: normal;
+  color: #f2994a;
+  line-height: 1.1;
+}
+
+.recomendacao-clima {
+  padding: 26px 24px 20px;
+  background-color: #ffffff;
+  border-top: 3px solid #e88936;
+  border-radius: 2px;
+}
+
+.recomendacao-clima h2 {
+  margin-bottom: 14px;
+  font-family: 'Anton', Impact, sans-serif;
+  font-size: 22px;
+  font-weight: normal;
+  text-transform: uppercase;
+}
+
+.recomendacao-clima p {
+  color: #475569;
+  font-size: 14.5px;
+  line-height: 1.65;
+}
+
+.horario-clima,
+.fonte-clima {
+  margin: 16px 0;
+  color: #475569;
+  font-size: 12.5px;
+  line-height: 1.5;
+}
+
+.fonte-clima a {
+  color: #082f34;
+  text-underline-offset: 3px;
+}
+
+.botao-atualizar-clima,
+.botao-voltar-inicio {
+  display: inline-block;
+  padding: 12px 20px;
+  margin-top: 6px;
+  background-color: #e88936;
+  color: #061c2b;
+  border: none;
+  border-radius: 2px;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.botao-atualizar-clima:hover:not(:disabled),
+.botao-voltar-inicio:hover {
+  background-color: #d97706;
+}
+
+.botao-atualizar-clima:focus-visible,
+.botao-voltar-inicio:focus-visible,
+.fonte-clima a:focus-visible {
+  outline: 2px solid #082f34;
+  outline-offset: 4px;
+}
+
+.botao-atualizar-clima:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+.estado-clima {
+  padding: 20px;
+  margin: 26px 0 18px;
+  background: #ffffff;
+  border-left: 3px solid #e88936;
+  font-size: 13.5px;
+  line-height: 1.5;
+}
+
+.erro-clima {
+  margin: 26px 0 18px;
+  padding: 8px 10px;
+  background-color: #fee2e2;
+  color: #b91c1c;
+  border: 1px solid #f87171;
+  border-radius: 2px;
+  font-size: 11px;
+  font-weight: bold;
+  line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+  .pagina-clima { padding-top: 32px; }
+  .cabecalho-clima h1,
+  .titulo-pagina-nao-encontrada { font-size: 32px; }
+  .dados-clima { grid-template-columns: 1fr; }
+  .botao-atualizar-clima { width: 100%; }
+}

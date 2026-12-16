@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import './Rodape.css';
 
 export function Rodape() {
@@ -5,9 +6,9 @@ export function Rodape() {
     <footer className="rodape">
       <div className="container rodape-principal">
         <div className="rodape-coluna rodape-marca">
-          <a href="#inicio">
+          <Link to="/">
             <img src="/images/logo.png" alt="Arena Solar" className="rodape-logo" />
-          </a>
+          </Link>
           <p className="rodape-descricao">
             Esporte, sol e conexão em uma estrutura feita para você viver o melhor da areia.
           </p>
@@ -16,18 +17,18 @@ export function Rodape() {
         <div className="rodape-coluna">
           <h4 className="rodape-titulo">SOBRE A ARENA</h4>
           <ul className="rodape-links">
-            <li><a href="#sobre">Nossa experiência</a></li>
-            <li><a href="#estrutura">Estrutura</a></li>
-            <li><a href="#cadastro">Seja um atleta</a></li>
+            <li><Link to="/#sobre">Nossa experiência</Link></li>
+            <li><Link to="/#estrutura">Estrutura</Link></li>
+            <li><Link to="/cadastro">Seja um atleta</Link></li>
           </ul>
         </div>
 
         <div className="rodape-coluna">
           <h4 className="rodape-titulo">MODALIDADES</h4>
           <ul className="rodape-links">
-            <li><a href="#modalidades">Beach Tennis</a></li>
-            <li><a href="#modalidades">Vôlei de Praia</a></li>
-            <li><a href="#modalidades">Futevôlei</a></li>
+            <li><Link to="/#modalidades">Beach Tennis</Link></li>
+            <li><Link to="/#modalidades">Vôlei de Praia</Link></li>
+            <li><Link to="/#modalidades">Futevôlei</Link></li>
           </ul>
         </div>
 
