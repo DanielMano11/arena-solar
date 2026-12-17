@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import './CardEsporte.css';
 
 export function CartaoEsporte({ numero, titulo, categoria, texto, imagem }) {
@@ -12,10 +13,10 @@ export function CartaoEsporte({ numero, titulo, categoria, texto, imagem }) {
           <p>{texto}</p>
         </div>
       </div>
-      <a href="#cadastro" className="botao-esporte">
+      <Link to="/cadastro" className="botao-esporte">
         <span>Explorar</span>
         <span className="seta-esporte">→</span>
-      </a>
+      </Link>
     </div>
   );
 }

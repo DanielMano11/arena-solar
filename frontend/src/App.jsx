@@ -6,9 +6,21 @@ import './App.css';
 
 export default function App() {
   const { pathname, hash } = useLocation();
+
   useEffect(() => {
-    if (hash) document.getElementById(hash.slice(1))?.scrollIntoView();
-    else window.scrollTo(0, 0);
+    if (hash) {
+      const secao = document.getElementById(hash.slice(1));
+      if (secao) secao.scrollIntoView();
+    } else {
+      window.scrollTo(0, 0);
+    }
   }, [pathname, hash]);
-  return <div className="aplicacao"><Cabecalho /><Outlet /><Rodape /></div>;
+
+  return (
+    <div className="aplicacao">
+      <Cabecalho />
+      <Outlet />
+      <Rodape />
+    </div>
+  );
 }

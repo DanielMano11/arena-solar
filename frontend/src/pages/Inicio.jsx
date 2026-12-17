@@ -6,7 +6,7 @@ import { CartaoEsporte } from '../components/Cards/CardEsportes/CardEsporte';
 
 export function Inicio() {
   return (
-    <div className="aplicacao">
+    <div>
       <Header />
 
       <main>
