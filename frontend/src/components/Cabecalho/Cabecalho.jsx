@@ -11,9 +11,9 @@ export function Cabecalho() {
 
         <nav className="menu">
           <Link to="/">Início</Link>
-          <Link to="/#sobre">Sobre a arena</Link>
-          <Link to="/#modalidades">Modalidades</Link>
           <Link to="/#estrutura">Estrutura</Link>
+          <Link to="/#modalidades">Modalidades</Link>
+          <Link to="/#sobre">Sobre a arena</Link>
           <Link to="/cadastro">Cadastro</Link>
           <Link to="/clima">Clima para jogar</Link>
         </nav>
